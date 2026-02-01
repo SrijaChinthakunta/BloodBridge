@@ -1,0 +1,140 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #b30000, #ff4d4d, #ffffff);
+    min-height: 100vh;
+}
+
+
+h1, h2, h3 {
+    color: #b30000;
+}
+
+.container {
+    width: 95%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #b30000;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #800000;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.6);
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(6px);
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border: 1px solid #ff1a1a;
+    box-shadow: 0 0 8px rgba(255, 0, 0, 0.5);
+    background: rgba(255,255,255,0.85);
+}
+
+a {
+    text-decoration: none;
+    color: #b30000;
+    font-weight: bold;
+}
+
+.navbar {
+    background: #b30000;
+    padding: 22px 40px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+.home-buttons {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.home-buttons a {
+    display: block;
+    background: white;
+    color: #b30000;
+    padding: 12px;
+    margin: 12px auto;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.home-buttons a:hover {
+    background: #ffe5e5;
+}
+
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+.home-grid a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #b30000;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.home-grid a:hover {
+    background: #ffe5e5;
+}
+
+.home-grid .full {
+    grid-column: span 2;
+    justify-content: center;
+}
+
+.tagline {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 22px;
+    color: white;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
