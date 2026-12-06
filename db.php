@@ -1,9 +1,17 @@
 <?php
-$host = "maglev.proxy.rlwy.net";
-$user = "root";
-$password = "LGsbzKaThUKsJweyqwoZCVYBIRtZQits";
-$database = "railway";
-$port = 33158;
+$databaseUrl = getenv("MYSQL_URL");
+
+if (!$databaseUrl) {
+    die("MYSQL_URL environment variable is missing.");
+}
+
+$db = parse_url($databaseUrl);
+
+$host = $db["host"];
+$user = $db["user"];
+$password = urldecode($db["pass"]);
+$database = ltrim($db["path"], "/");
+$port = $db["port"] ?? 3306;
 
 $conn = new mysqli($host, $user, $password, $database, $port);
 
